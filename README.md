@@ -23,15 +23,15 @@ ${\color{#ae252e}\text{SP7 ‎ ‎ ‎ ‎ }}$ ${\color{#2f8caa}\text{SP / SO 71
    <table>
     <tr>
       <td>   
-${\textsf{\color{#1667a1} ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎  Аларның }}$  ${\textsf{\color{#2f8caa} көннәре }}$  ${\textsf{\color{#ae252e} саналган }}$  ${\textsf{\color{#1667a1} мин }}$  ${\textsf{\color{#2f8caa} сорадым }}$  ${\textsf{\color{#ae252e} Тәңгредән,  ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ }}$
+${\textsf{\color{#1667a1} ‎ ‎ ‎ ‎ ‎Аларның }}$  ${\textsf{\color{#2f8caa} көннәре }}$  ${\textsf{\color{#ae252e} саналган }}$  ${\textsf{\color{#1667a1} мин }}$  ${\textsf{\color{#2f8caa} сорадым }}$  ${\textsf{\color{#ae252e} Тәңгредән,  ‎ ‎ ‎ ‎‎ }}$
       </td>
     </tr>
   </table>
 <br>
 
-${\color{#1667a1}\text{ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ Cuddles always allowed, unless stated otherwise.}}$
+${\color{#1667a1}\text{ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ Cuddles always allowed, unless stated otherwise.}}$
 <p align=left>
-${\color{#1667a1}\text{ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎‎ ‎  ‎ W2I at all times, since I'm AFK a lot.}}$
+${\color{#1667a1}\text{ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ W2I at all times, since I'm AFK a lot.}}$
 <p align=left>
 
 ‎  ‎ 
@@ -39,7 +39,7 @@ ${\color{#1667a1}\text{ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ 
    <table>
     <tr>
       <td>   
-${\textsf{\color{#1667a1} ‎ ‎ ‎‎ ‎ ‎  ‎  Синең }}$  ${\textsf{\color{#2f8caa} догаларың }}$  ${\textsf{\color{#ae252e} сакламас }}$  ${\textsf{\color{#1667a1} сап-}}$  ${\textsf{\color{#2f8caa}салкын }}$  ${\textsf{\color{#ae252e} кабереңнән.  ‎ ‎ ‎ ‎ ‎ }}$
+${\textsf{\color{#1667a1} ‎ ‎ ‎‎ ‎ ‎  ‎  Синең }}$  ${\textsf{\color{#2f8caa} догаларың }}$  ${\textsf{\color{#ae252e} сакламас }}$  ${\textsf{\color{#1667a1} сап -}}$ ${\textsf{\color{#2f8caa}салкын }}$  ${\textsf{\color{#ae252e} кабереңнән.  ‎ ‎ ‎ ‎ ‎ }}$
       </td>
     </tr>
   </table>
